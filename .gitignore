@@ -1,0 +1,70 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+cloud-sql-proxy.exe
+클라우드플레어키.json
+프록시실행.bat
+
+### 환경설정 API 포함 => 유출ㄴㄴㄴㄴㄴㄴㄴㄴ!!!!!!!!!!!!!!!!!!!!!
+ai-service/.env
+.env
+ingest/.env
+elasticsearch/.env
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### local properties ###
+application-local.properties
+
+### Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.python-version
+.venv/
+venv/
+
+### Docker ###
+docker/volumes/
+docker/volumes/*
+docker/docker-compose.yml
+elasticsearch/elastic/ls/jars/
+elasticsearch/env.env
+elasticsearch/elastic/data/
